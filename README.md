@@ -1,90 +1,52 @@
-﻿# FitLog â€” Workout Library
+﻿#  FitLog
 
-FitLog is a responsive workout library application built with Next.js, React, and TypeScript. Users can explore workouts, view detailed exercise information, create a daily workout plan, track completed workouts, and save exercises for later.
+### Workout Library & Daily Fitness Planner
 
-## Features
+## 📌 About The Project
 
-1. **Workout Library:** Browse 12 workouts with exercise images, muscle groups, equipment, duration, calories, and ratings.
-2. **Workout Details:** View detailed workout information, including descriptions, muscle groups, equipment, difficulty, sets, reps, duration, calories, ratings, and instructions.
-3. **Today's Plan:** Add workouts to a daily plan with a maximum limit of five exercises.
-4. **Saved Workouts:** Save exercises for later and manage the saved list.
-5. **Workout Tracking:** Mark exercises as completed and remove them from your plan.
-6. **Plan Summary:** View total exercises, estimated workout duration, and calories.
-7. **Sorting:** Sort workouts by duration, calories, or rating.
-8. **Local Storage:** Preserve today's plan, saved workouts, and completion status after refreshing the browser.
-9. **Responsive Design:** Designed for mobile, tablet, and desktop screens.
-10. **Notifications:** Receive toast notifications when adding, saving, completing, or removing workouts.
-11. **Loading and Error Handling:** Includes loading states and a custom 404 page for unavailable routes.
+FitLog is a web-based workout management application designed to make daily exercise planning easier. It provides a collection of workouts where users can explore exercises, check their details, organize a personal workout schedule, and keep track of their progress. Users can also bookmark exercises they want to try later.
 
-## Technologies Used
+## 🧰 Built With
 
-- Next.js (App Router)
+- Next.js
 - React
 - TypeScript
 - Tailwind CSS
-- Context API
 - React Toastify
 - Lucide React
-- Local Storage
+- Context API
 - REST API
+- Browser Local Storage
 
-## API
+## ⭐ Core Features
 
-FitLog uses the following workout API:
+### 1. Explore Workouts
+- Discover a collection of 12 exercises for different muscle groups.
+- Check exercise categories, required equipment, time, estimated calories, and ratings.
+- Choose any exercise to open its dedicated details page.
 
-- **All Workouts:** `https://api.api-store.workers.dev/api/fitlog`
-- **Single Workout:** `https://api.api-store.workers.dev/api/fitlog/:id`
+### 2. Exercise Information
+- Get an overview of each exercise with its description and image.
+- Check difficulty level, equipment, sets, reps, and other workout statistics.
+- Follow the provided instructions to understand each exercise.
+- Add an exercise to the daily plan or keep it in the saved list.
 
-## Getting Started
+### 3. Personal Workout Planner
+- Build a daily exercise schedule with a limit of five workouts.
+- See the combined exercise count, estimated time, and calorie total.
+- Access all planned exercises from the My Plan page.
 
-### 1. Clone the repository
+### 4. Saved Exercise Collection
+- Keep interesting workouts in a separate saved list.
+- Open the Saved tab to find and manage those exercises whenever needed.
 
-```bash
-git clone https://github.com/mirzaruksana25/Fit-Log.git
-```
+### 5. Progress & Plan Controls
+- Mark exercises as completed after finishing them.
+- Remove exercises that are no longer needed.
+- Arrange the workout list by duration, calories, or rating.
+- Get instant feedback through toast messages.
+- Retain plan details and saved exercises after refreshing the page.
 
-### 2. Navigate to the project directory
+## 📱 Responsive Interface
 
-```bash
-cd fit-log
-```
-
-### 3. Install dependencies
-
-```bash
-npm install
-```
-
-### 4. Start the development server
-
-```bash
-npm run dev
-```
-
-Open [http://localhost:3000](http://localhost:3000) in your browser.
-
-## Available Routes
-
-| Route | Description |
-|---|---|
-| `/` | Workout Library |
-| `/workout/[id]` | Workout Details |
-| `/my-plan` | Today's Plan and Saved Workouts |
-
-## Production Build
-
-To create an optimized production build, run:
-
-```bash
-npm run build
-```
-
-## Deployment
-
-The application can be deployed on [Vercel](https://vercel.com/).
-
-After connecting the GitHub repository to Vercel, deploy the project and use the generated live URL to access FitLog.
-
----
-
-Â© 2026 FitLog â€” Workout Library. Train hard, log honest.
+FitLog adapts its layout to different screen sizes, providing a usable experience on mobile phones, tablets, and desktop devices.
